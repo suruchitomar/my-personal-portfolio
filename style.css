@@ -1,0 +1,424 @@
+/* =================================
+   1. GOOGLE FONT
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =================================
+   2. UNIVERSAL CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =================================
+   3. HEADER AND NAVBAR
+================================= */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: rgba(15, 23, 42, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 15px rgba(0, 217, 255, 0.1);
+    animation: slideDown 1s ease;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #00d9ff;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 15px #00d9ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.4s;
+    position: relative;
+}
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #00d9ff;
+    left: 0;
+    bottom: -7px;
+    transition: 0.4s;
+}
+
+.navbar ul li a:hover {
+    color: #00d9ff;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* =================================
+   4. HOME SECTION
+================================= */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+            135deg,
+            #0b1120,
+            #142b45,
+            #101820
+    );
+}
+
+.home-content {
+    animation: fadeInUp 1.5s ease;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    color: #cccccc;
+    animation: fadeIn 1s ease;
+}
+
+.home-content h1 {
+    font-size: 60px;
+    font-weight: 800;
+    color: #00d9ff;
+    margin: 10px 0;
+    text-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+    animation: fadeInUp 1.5s ease;
+}
+
+.home-content h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.home-content p {
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   5. BUTTON ANIMATION
+================================= */
+
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #00d9ff;
+    color: #0b1120;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 30px;
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.4);
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #00d9ff;
+}
+
+
+/* =================================
+   6. COMMON SECTION
+================================= */
+
+section {
+    padding: 90px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 40px;
+    color: #00d9ff;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.heading::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #00d9ff;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+
+/* =================================
+   7. ABOUT SECTION
+================================= */
+
+.about {
+    background: #111c30;
+    text-align: center;
+}
+
+.about-content p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 2;
+    color: #cbd5e1;
+    animation: fadeInUp 1.5s ease;
+}
+
+
+/* =================================
+   8. SKILLS SECTION
+================================= */
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill-box {
+    background: #162338;
+    width: 210px;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 217, 255, 0.3);
+    transition: 0.5s;
+    animation: fadeInUp 1.5s ease;
+}
+
+.skill-box h3 {
+    color: #00d9ff;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.skill-box p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.skill-box:hover {
+    transform: translateY(-12px) scale(1.05);
+    background: #1c3554;
+    box-shadow: 0 0 25px rgba(0, 217, 255, 0.3);
+}
+
+
+/* =================================
+   9. PROJECT SECTION
+================================= */
+
+.projects {
+    background: #111c30;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-box {
+    background: #0b1120;
+    width: 270px;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 217, 255, 0.2);
+    transition: 0.5s;
+    animation: fadeInUp 1.5s ease;
+}
+
+.project-box h3 {
+    color: #00d9ff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project-box p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.project-box:hover {
+    transform: translateY(-12px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 25px rgba(0, 217, 255, 0.3);
+}
+
+
+/* =================================
+   10. CONTACT SECTION
+================================= */
+
+.contact {
+    text-align: center;
+    background: #0b1120;
+}
+
+.contact-content p {
+    font-size: 16px;
+    margin: 18px 0;
+    color: #cbd5e1;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background: #111c30;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+    border-top: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+
+/* =================================
+   12. KEYFRAME ANIMATIONS
+================================= */
+
+@keyframes fadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes slideDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =================================
+   13. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        min-height: 75vh;
+        padding: 50px 7%;
+    }
+
+    .home-content h1 {
+        font-size: 40px;
+    }
+
+    .home-content h2 {
+        font-size: 23px;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    .skill-box,
+    .project-box {
+        width: 100%;
+    }
+
+}
